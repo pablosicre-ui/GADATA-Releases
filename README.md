@@ -4,15 +4,23 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.2
+## GADATA · 0.21.0.3
+
+**Varios arranques de asa en un perfil.** Si ya tienes trazado el arranque inferior, pulsa «+ Añadir arranque» para incorporar el superior. Puedes detectarlo o marcarlo a mano. Ajusta por separado los contornos, las proyecciones y las vistas. Si la evidencia lo permite, indica que corresponden a una misma asa en «Misma asa que». El tramo perdido queda sin dibujar.
+
+[Cómo añadir, editar y guardar los arranques](desktop/0.21.0.3/README.md)
+
+### Se mantiene la corrección de la 0.21.0.2
 
 **Diámetro y digitalización.** Si corriges el diámetro al dibujar, revisa la lámina y pulsa «Revisar diámetro y guardar». GADATA muestra el valor de la ficha y el del dibujo. Al confirmar, guarda ambos cambios juntos. Si cancelas, el dibujo sigue abierto. En perfiles completos solo cambia la medida elegida, boca o base.
 
 Si cambias el diámetro después de colocar una fotografía, comprueba el encaje en «Color y acabados» y vuelve a aplicar la foto. Se conservan el recorte y los ajustes.
 
-**Si ya utilizas la 0.21.0.1**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+### Cómo actualizar
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.2
+**Si ya utilizas la 0.21.0.1 o la 0.21.0.2**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.3
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
