@@ -1,0 +1,14 @@
+{
+  "schema": 2,
+  "product": "org.gadata.desktop",
+  "runtime": 2,
+  "version": "0.21.0.1",
+  "size": 10254223,
+  "sha256": "d20ea196889c123690eecf2979aa998d539cf1ed5b88f3ecbb5b5f8661150766",
+  "parts": [
+    "4e416637cb486f4ef4843863e1019bb76faede98fa5de262ba0642c49874af87",
+    "7bc535d193782c389b698f22fe98657b216e405816ba3cda233419a86eb599fe",
+    "1dfde0449695d66e3e1afb32e200c577d32cda08f82a659bb267cb9e9f7583da"
+  ],
+  "signature": "LOa6Y9v32INfTThg8YDfehbYmw+eZD+nTpl4HTTIxkPePJv5/9vMmITm68ZrGr9ynglsjs6aY7TYxFQP5rthCg=="
+}
