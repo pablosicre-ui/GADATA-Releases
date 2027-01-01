@@ -4,7 +4,17 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.4
+## GADATA · 0.21.0.5
+
+**Galbos.** Marca en la pared el punto donde estimaste el diámetro. La cota parte de esa marca y se guarda con el dibujo. Puedes conservar solo la sección si te falta el diámetro.
+
+**Roturas y asas.** La curva de la pared se calcula hasta la punta de la rotura. En un asa que conserva pared entre dos fracturas, elige el extremo y pulsa **+ Añadir rotura** para marcar ese tramo. La unión discontinua y el corte se editan por separado.
+
+**Fotocomposición.** Coloca una foto en **Interior · izquierda** y otra en **Exterior · derecha**. Ajusta cada una, pulsa **Aplicar al dibujo** y guarda las dos en **Lámina individual**.
+
+[Guía de digitalización de la 0.21.0.5](desktop/0.21.0.5/README.md)
+
+### Cámara y estudio de materiales
 
 **Una sesión de cámara para varias piezas.** En el ordenador, pulsa «Continuar estudio con cámara» para cambiar de ficha. Vuelve al visor con «Revisar fotos» o el botón flotante «Cámara». Si sales por «Volver», también puedes elegir mantener el móvil conectado.
 
@@ -26,9 +36,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Si ya utilizas la 0.21.0.1, la 0.21.0.2 o la 0.21.0.3**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+**Si ya utilizas la 0.21.0.1, la 0.21.0.2, la 0.21.0.3 o la 0.21.0.4**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.4
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.5
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
