@@ -4,7 +4,15 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.3
+## GADATA · 0.21.0.4
+
+**Una sesión de cámara para varias piezas.** En el ordenador, pulsa «Continuar estudio con cámara» para cambiar de ficha. Vuelve al visor con «Revisar fotos» o el botón flotante «Cámara». Si sales por «Volver», también puedes elegir mantener el móvil conectado.
+
+**Cámara 40.4.** Si cambias de aplicación o bloqueas el móvil, vuelve a la misma pestaña. Con el enlace activo, el visor intenta reanudarse solo si vuelves a la misma pieza en dos minutos. Si cambias de pieza durante la pausa o tardas más, comprueba el identificador y pulsa «Reanudar trípode». La toma pendiente conserva su destino.
+
+[Cómo mantener la conexión durante el estudio](desktop/0.21.0.4/README.md)
+
+### Se mantienen los arranques de asa de la 0.21.0.3
 
 **Varios arranques de asa en un perfil.** Si ya tienes trazado el arranque inferior, pulsa «+ Añadir arranque» para incorporar el superior. Puedes detectarlo o marcarlo a mano. Ajusta por separado los contornos, las proyecciones y las vistas. Si la evidencia lo permite, indica que corresponden a una misma asa en «Misma asa que». El tramo perdido queda sin dibujar.
 
@@ -18,9 +26,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Si ya utilizas la 0.21.0.1 o la 0.21.0.2**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+**Si ya utilizas la 0.21.0.1, la 0.21.0.2 o la 0.21.0.3**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.3
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.4
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
