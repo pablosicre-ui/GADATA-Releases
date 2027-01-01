@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="232" viewBox="0 0 1120 232" role="img" aria-labelledby="title description">
+<title id="title">GADATA · Sistema de Información Arqueológica</title>
+<desc id="description">La marca de GADATA y un dibujo cerámico esquemático con la sección a la izquierda y el alzado a la derecha.</desc>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ded9ca" stroke-width="1"/></pattern>
+ <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V5" stroke="#984c2e" stroke-width="2"/></pattern>
+ <clipPath id="body"><path d="M840 61H1014Q1028 61 1028 68Q1028 73 1019 77C1008 123 952 146 880 159Q874 162 881 167L896 176Q903 180 900 187H881L872 180H840Z"/></clipPath>
+</defs>
+<rect width="1120" height="232" rx="14" fill="#faf8f2"/>
+<g transform="translate(46 53) scale(.98)"><rect x="2" y="2" width="124" height="124" rx="26" fill="#263346"/><path d="M2 40H126V65H2Z" fill="#AA733F"/><path d="M2 64H126V88H2Z" fill="#984C2E"/><path d="M94 32H41C35 32 32 35 32 41V87C32 93 35 96 41 96H88C94 96 97 93 97 87V64H66" fill="none" stroke="#FFF4E4" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></g>
+<g font-family="DejaVu Sans, sans-serif" fill="#263346">
+ <text x="198" y="126" font-weight="bold" font-size="75" letter-spacing="-2">GADATA</text>
+ <text x="202" y="164" font-size="20">Sistema de Información Arqueológica</text>
+</g>
+<rect x="600" y="20" width="480" height="192" fill="url(#grid)" opacity=".8"/>
+<g fill="none" stroke="#9e917a" stroke-width="1.2">
+ <path d="M660 50V26M1020 50V26M660 38H1020M653 45L667 31M1013 45L1027 31M742 187H938"/>
+ <path d="M840 14V215" stroke-dasharray="8 5"/>
+</g>
+<g clip-path="url(#body)">
+ <rect x="840" y="60" width="200" height="130" fill="#fffdf8"/>
+ <path d="M840 67H1030V77H840ZM840 84H1020V89H840ZM840 115H1000V124H840ZM840 158H892V166H840ZM840 181H906V187H840Z" fill="#984c2e"/>
+ <rect x="840" y="93" width="180" height="18" fill="url(#hatch)"/>
+ <path d="M840 94H1018M840 110H1012M840 130H994M840 135H990M840 176H903" stroke="#aa733f" stroke-width="2"/>
+</g>
+<path d="M840 61H1014Q1028 61 1028 68Q1028 73 1019 77C1008 123 952 146 880 159Q874 162 881 167L896 176Q903 180 900 187H881L872 180H840" fill="none" stroke="#263346" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M666 60Q652 60 652 68Q652 73 661 77C672 123 728 146 800 159Q806 162 799 167L784 176Q777 180 780 188H799Q796 183 804 178L816 170Q821 166 840 166V151C773 148 689 113 680 74Q679 60 666 60Z" fill="#263346"/>
+<path d="M665 61H840V180M683 84H840M840 77H1019" stroke="#263346" stroke-width="1.7" fill="none"/>
+</svg>
