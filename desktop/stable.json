@@ -2,13 +2,13 @@
   "schema": 2,
   "product": "org.gadata.desktop",
   "runtime": 2,
-  "version": "0.21.0.9",
-  "size": 10348107,
-  "sha256": "d2a5351934ba0448aaefbf0060c76117a4faec034b07453fd102724cd6060183",
+  "version": "0.21.0.10",
+  "size": 10361533,
+  "sha256": "7c4b73526621347b450c65fd2b7c2a455d18f1b0d0cd522405291804a9385651",
   "parts": [
-    "1fd1fa58d52bc316dd03fe807da35b5228938efd1096281a7f02de7e4983c727",
-    "e24c0bdadc29a9de0967eaf248ce597dc13cf4f5681a9ecffa1ee643d6a1255d",
-    "96a96a1a90571ca2c89cd8623403f62d2110a2bfa85412e38d2b9d0cb75641fc"
+    "511afe87f11fa08924997e4aa939081acf15d12741416d1694f26388e5d3dccf",
+    "602ee39acfb3f7a91d6f15874a8b53667dd1ed715e1000288df9749ca790819b",
+    "6e5bbdecd31d1ed20fe0e1269e9d21b58adb993a2236203be64f6bc03a887d18"
   ],
-  "signature": "uisjOQ5z+N2Or03oS4ZOgDBzSJR/6W7Krxsi7pYytLM9dquNUGqmaVCW3HJwrf+OGCDdG9/t81MeVCiC9KMgCg=="
+  "signature": "J4DIhvb6vk1i0d4lV1IwEHmtfd5FkNuP+sqvWrHS9x63Zqd8Y4NOxGjdjBRkKgpg0f6wHXcHH6kcGuv3sg05DA=="
 }
