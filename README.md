@@ -4,7 +4,23 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.8
+## GADATA · 0.21.0.9
+
+En **Sesión fotográfica**, pulsa **Repetir** en la galería o en **Ampliar**. Comprueba la sigla y dispara desde el visor del ordenador. Compara las dos tomas y elige **Usar nueva**, **Conservar anterior** o **Mantener ambas**. En este último caso la nueva se guarda en el lote como adicional de la misma pieza.
+
+**Quitar del lote** retira con confirmación una toma provisional. Puedes seguir fotografiando las demás piezas con el móvil conectado. Las fotografías verificadas se conservan.
+
+**Ajustar A4** permite corregir una provisional desde el original. Marca los centros de los cuatro cuadrados siguiendo la orientación del texto de la plantilla, empieza arriba a la izquierda y avanza en sentido horario. En la plantilla antigua activa **Escala impresa abajo**. Revisa **Ver resultado** antes de pulsar **Aplicar encuadre**. Si falta alguna marca, repite la foto.
+
+**El filtro de la galería solo cambia lo que ves.** Por ejemplo, **Importar 5 archivos · 2 fichas** incluye las dos piezas aunque solo esté visible una. Revisa todas las asignaciones antes de importar.
+
+En **Asa completa**, al marcar el corte puedes buscar el óvalo en la hoja completa si se verifica su posición. Usa **Ver hoja** para localizarlo. Se mantienen los puntos y la escala del perfil.
+
+La actualización afecta al ordenador y mantiene la web Cámara 40.4.
+
+[Guía de fotografía, asas y actualización](desktop/0.21.0.9/README.md)
+
+### Digitalización · 0.21.0.8
 
 En **Digitalización → Perfil y eje**, traza la pared y abre **Asa completa** aunque el eje siga pendiente. GADATA propone el contorno a partir del escaneo y, cuando se distinguen, las dos marcas de corte y la sección. Puedes pulsar **Manual** para retirar la propuesta. Si ya tenías el asa, usa **+ Añadir sección** para conservar el contorno.
 
@@ -58,9 +74,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Desde las versiones 0.21.0.1 a 0.21.0.7**, abre **Actualizaciones → Comprobar ahora**. Cuando aparezca **Lista para el próximo inicio**, guarda el trabajo en curso antes de cerrar y volver a abrir GADATA. Si has trazado un asa en la 0.21.0.7, guarda la digitalización en **Lámina individual** antes de salir.
+**Desde las versiones 0.21.0.1 a 0.21.0.8**, abre **Actualizaciones → Comprobar ahora**. Guarda los dibujos en **Lámina individual**. Espera a que lleguen las fotos y revisa el lote. Importa las tomas aprobadas o utiliza **Guardar borrador** si está disponible y comprueba la confirmación. Cuando aparezca **Lista para el próximo inicio**, cierra GADATA y vuelve a abrirla.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.8
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.9
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
