@@ -4,13 +4,17 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.7
+## GADATA · 0.21.0.8
 
-**Asa completa** permite trazar un asa íntegra unida a la pared. En **Digitalización → Perfil y eje**, traza el recipiente, confirma el diámetro o pulsa **Sin diámetro** y dibuja el asa. Tras la segunda unión, marca las dos rayitas de corte y cierra la sección exenta. Si falta la sección, puedes omitirla.
+En **Digitalización → Perfil y eje**, traza la pared y abre **Asa completa** aunque el eje siga pendiente. GADATA propone el contorno a partir del escaneo y, cuando se distinguen, las dos marcas de corte y la sección. Puedes pulsar **Manual** para retirar la propuesta. Si ya tenías el asa, usa **+ Añadir sección** para conservar el contorno.
 
-Una pieza admite varias asas y cada asa admite varios cortes y secciones. Al mostrar también el alzado se conserva una sola sección por corte. Revisa y guarda en **Lámina individual**.
+**Mover sección** permite arrastrar el óvalo y sus guiones sin alterar el corte ni la escala. Las flechas ajustan la posición en pasos de 0,1 mm. **Posición original** deshace el desplazamiento. Pulsa **Aplicar ajustes**.
 
-[Guía de trazado y actualización](desktop/0.21.0.7/README.md)
+En un borde o fondo, pulsa **Usar Ø de la ficha** cuando esté disponible y **Marcar punto**. En un galbo, si vacías la cifra, **Recuperar Ø del galbo** restaura el valor de ese punto durante la sesión. Confirma el eje o elige **Sin diámetro** antes de revisar y guardar en **Lámina individual**.
+
+**Roturas de borde.** Si la tinta sobrepasa el encuentro con la pared interior, revisa la propuesta de la punta B. Al moverla, el tramo recto desde el vértice de la V conserva su forma.
+
+[Guía de trazado y actualización](desktop/0.21.0.8/README.md)
 
 ### Estudio de materiales · 0.21.0.6
 
@@ -54,9 +58,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Si ya utilizas la 0.21.0.1, la 0.21.0.2, la 0.21.0.3, la 0.21.0.4, la 0.21.0.5 o la 0.21.0.6**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+**Desde las versiones 0.21.0.1 a 0.21.0.7**, abre **Actualizaciones → Comprobar ahora**. Cuando aparezca **Lista para el próximo inicio**, guarda el trabajo en curso antes de cerrar y volver a abrir GADATA. Si has trazado un asa en la 0.21.0.7, guarda la digitalización en **Lámina individual** antes de salir.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.7
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.8
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
