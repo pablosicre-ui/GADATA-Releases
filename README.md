@@ -4,7 +4,15 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.6
+## GADATA · 0.21.0.7
+
+**Asa completa** permite trazar un asa íntegra unida a la pared. En **Digitalización → Perfil y eje**, traza el recipiente, confirma el diámetro o pulsa **Sin diámetro** y dibuja el asa. Tras la segunda unión, marca las dos rayitas de corte y cierra la sección exenta. Si falta la sección, puedes omitirla.
+
+Una pieza admite varias asas y cada asa admite varios cortes y secciones. Al mostrar también el alzado se conserva una sola sección por corte. Revisa y guarda en **Lámina individual**.
+
+[Guía de trazado y actualización](desktop/0.21.0.7/README.md)
+
+### Estudio de materiales · 0.21.0.6
 
 **Cronología.** En «Tipología y cronología», selecciona un periodo para ver sus siglos. Con «Edad Moderna» se ofrecen inicialmente XV, XVI, XVII y XVIII. Activa «Un solo siglo» y elige una fecha una vez para fijar ambos límites. Los valores antiguos fuera del intervalo quedan visibles.
 
@@ -46,9 +54,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Si ya utilizas la 0.21.0.1, la 0.21.0.2, la 0.21.0.3, la 0.21.0.4 o la 0.21.0.5**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+**Si ya utilizas la 0.21.0.1, la 0.21.0.2, la 0.21.0.3, la 0.21.0.4, la 0.21.0.5 o la 0.21.0.6**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.6
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.7
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
