@@ -4,7 +4,19 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.10
+## GADATA · 0.21.0.11
+
+En **Asa completa** y **Arranque de asa** puedes elegir **Sección**, **Ambos lados** o **Alzado** cuando hay eje. En el asa completa, **Mover sección** permite recolocar el óvalo y sus guiones sin alterar el corte ni la escala.
+
+En **Líneas y cortes**, pulsa **+ Línea horizontal** y señala el asa completa. La línea se ajusta al tramo elegido. Para dibujar una curva, usa **Trazo libre**. Cada detalle queda en el lado donde lo trazas, aunque se vea el asa a ambos lados.
+
+En un **galbo** con diámetro estimado, la horizontal termina en el eje. Para ocultarla, desmarca **Mostrar radio del galbo** en **Perfil y eje**. El dibujo conserva el diámetro, el punto de medida y el alzado.
+
+**Antes de compartir una lámina editable con trazos en el asa**, actualiza los equipos que vayan a editarla a la 0.21.0.11 o posterior.
+
+[Guía de trazos en las asas y radio de los galbos](desktop/0.21.0.11/README.md)
+
+### Autoguardado, borde y medidas de las asas · 0.21.0.10
 
 Puedes abrir **Describir forma** mientras se guarda un cambio anterior en la misma ficha. Al terminar el autoguardado local, la guía conserva lo que estabas describiendo. Pulsa **Aplicar a la ficha** para incorporar esos cambios y comprueba la confirmación en la cabecera.
 
@@ -86,9 +98,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Desde las versiones 0.21.0.1 a 0.21.0.9**, abre **Actualizaciones → Comprobar ahora**. Comprueba el guardado de las fichas y guarda los dibujos desde **Lámina individual**. Espera a que lleguen las fotos. Importa las aprobadas o comprueba que has guardado el borrador. Cuando veas **Lista para el próximo inicio**, cierra GADATA y vuelve a abrirla.
+**Desde las versiones 0.21.0.1 a 0.21.0.10**, abre **Actualizaciones → Comprobar ahora**. Comprueba el guardado de las fichas y guarda los dibujos desde **Lámina individual**. Espera a que lleguen las fotos. Importa las aprobadas o comprueba que has guardado el borrador. Cuando veas **Lista para el próximo inicio**, cierra GADATA y vuelve a abrirla.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.10
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.11
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
