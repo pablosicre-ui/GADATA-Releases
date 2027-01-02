@@ -4,7 +4,17 @@
 
 La aplicación de escritorio guarda el trabajo en la carpeta elegida por el investigador. Funciona sin conexión. Este repositorio distribuye el programa y sus actualizaciones.
 
-## GADATA · 0.21.0.5
+## GADATA · 0.21.0.6
+
+**Cronología.** En «Tipología y cronología», selecciona un periodo para ver sus siglos. Con «Edad Moderna» se ofrecen inicialmente XV, XVI, XVII y XVIII. Activa «Un solo siglo» y elige una fecha una vez para fijar ambos límites. Los valores antiguos fuera del intervalo quedan visibles.
+
+**Descripción.** La propuesta se actualiza al editar la ficha y conserva el orden de los apartados. Puedes validarla directamente. Los textos personales y validados se conservan.
+
+**Estudio en serie.** Los campos ordinarios se guardan en segundo plano. Al pasar a otra pieza, GADATA comprueba el guardado y mantiene la pestaña. Si la escritura falla, te quedas en la ficha con tus cambios.
+
+[Guía de estudio y actualización](desktop/0.21.0.6/README.md)
+
+### Digitalización · 0.21.0.5
 
 **Galbos.** Marca en la pared el punto donde estimaste el diámetro. La cota parte de esa marca y se guarda con el dibujo. Puedes conservar solo la sección si te falta el diámetro.
 
@@ -36,9 +46,9 @@ Si cambias el diámetro después de colocar una fotografía, comprueba el encaje
 
 ### Cómo actualizar
 
-**Si ya utilizas la 0.21.0.1, la 0.21.0.2, la 0.21.0.3 o la 0.21.0.4**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
+**Si ya utilizas la 0.21.0.1, la 0.21.0.2, la 0.21.0.3, la 0.21.0.4 o la 0.21.0.5**, abre «Actualizaciones» y pulsa «Comprobar ahora». Cuando aparezca «Lista para el próximo inicio», cierra y vuelve a abrir GADATA. Guarda tu trabajo antes de cerrar. Los cambios que sigan únicamente en memoria se perderán al salir.
 
-### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.5
+### Primera instalación · 0.21.0.1 con actualización a la 0.21.0.6
 
 [Descargar la versión de prueba para Windows y macOS](https://github.com/pablosicre-ui/GADATA-Releases/releases/tag/v0.21.0.1) · [Huellas SHA-256](desktop/0.21.0.1/SHA256SUMS.txt)
 
